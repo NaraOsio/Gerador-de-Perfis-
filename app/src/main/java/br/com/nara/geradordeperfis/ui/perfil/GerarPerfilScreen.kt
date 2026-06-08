@@ -69,8 +69,10 @@ fun GerarPerfilScreen() {
             colors = ButtonDefaults.buttonColors(
                 containerColor = Color(0xFF6200EE)
             ),
-            modifier = Modifier.fillMaxWidth()
-        ) {
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(60.dp)
+        ){
             Text("Gerar Perfil")
         }
 
